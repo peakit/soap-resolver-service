@@ -1,0 +1,8 @@
+com\forms\resolver\policy\dto\FieldResolutionResponse$FieldResolutionResponseBuilder.class
+com\forms\resolver\policy\dto\FieldResolutionResponse.class
+com\forms\resolver\policy\PolicyResolverApplication.class
+com\forms\resolver\policy\service\PolicyResolverServiceImpl.class
+com\forms\resolver\policy\dto\FieldResolutionRequest$FieldResolutionRequestBuilder.class
+com\forms\resolver\policy\controller\PolicyResolverController.class
+com\forms\resolver\policy\service\PolicyResolverService.class
+com\forms\resolver\policy\dto\FieldResolutionRequest.class
